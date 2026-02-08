@@ -1,0 +1,31 @@
+
+:root {
+    --font-main: Inter-project;
+
+    --color-bg-main: #BAC3CA;
+    --color-interface-dark: #2A2E30;
+    --color-interface-light: #EEF0F2;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+body {
+    min-height: 100vh;
+    font-family: var(--font-main);
+    font-weight: 700;
+    font-size: 24px;
+    color: var(--color-interface-dark);
+    line-height: 2;
+    background: radial-gradient(166.4% 228.93% at 119.41% 228.93%, #ABE1DF 29%, #E7F6F5 51.79%, #F8F9FA 84.6%)
+}
